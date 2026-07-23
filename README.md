@@ -26,15 +26,3 @@ The evaluation codes that generate confusion matrices, classification reports, a
 
 The final weights (final_sealed_model.pth) that achieved the best performance are saved automatically upon training completion.
 
-Reference
-The dataset and model architecture used in ground surface classification are presented here. If you are going to use our dataset and codes, please cite the following publication.
-
-code：
-@article{MicroSurfNet2026,
-  title={MicroSurf-Net: Ultra-Lightweight Deep Learning Framework for Predictive Ground Surface Classification},
-  author={Your Name},
-  journal={Target Journal Name},
-  volume={},
-  pages={},
-  year={2026}
-}
